@@ -1,4 +1,4 @@
-# MIT-NCOG
+# MIT-NO CLAUDE, CODEX, GOOGLE, X LICENSE
 
 **0.1.0-draft** · A proposed extension of [MITNC-1.0](https://github.com/the-shop/mitnc) that excludes Anthropic, OpenAI, Google, X (formerly Twitter) and SpaceX.
 
