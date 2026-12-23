@@ -1,6 +1,6 @@
 # MIT-NCOG
 
-**0.1.0-draft** · A proposed extension of [MITNC-1.0](https://github.com/the-shop/mitnc) that excludes Anthropic, OpenAI and Google.
+**0.1.0-draft** · A proposed extension of [MITNC-1.0](https://github.com/the-shop/mitnc) that excludes Anthropic, OpenAI, Google, X (formerly Twitter) and SpaceX.
 
 [Read the complete license template](LICENSE.template) · [Compare the original terms](LICENSE)
 
@@ -10,7 +10,7 @@ The draft keeps MIT-style permissions for other recipients, including commercial
 
 | Question | How the draft handles it |
 | --- | --- |
-| Who is added? | OpenAI operators and Google LLC, their successors, assigns and affiliates, and people and systems acting for them under Section 2. |
+| Who is added? | OpenAI operators, Google LLC, X Corp. and the operators of X, and Space Exploration Technologies Corp. and the operators of SpaceX. The same rules cover their successors, assigns, affiliates and the people and systems acting for them under Section 2. |
 | How far does that reach? | The control test includes common control. This can reach other Alphabet companies. |
 | Can I publish on GitHub? | The public hosting exception remains in Section 2(c). |
 | Can I use an AI assistant? | Independent tool choice alone does not exclude you. The provider gets no permission for its own reuse. Check what the service retains before uploading work. |

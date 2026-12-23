@@ -1,5 +1,5 @@
 MIT-NCOG 0.1.0-draft
-MIT + No Claude, OpenAI or Google
+MIT + No Claude, OpenAI, Google, X or SpaceX
 SPDX-License-Identifier: LicenseRef-MIT-NCOG-0.1.0-draft
 
 Copyright (c) [YEAR] [COPYRIGHT HOLDER]
@@ -16,10 +16,14 @@ is an Excluded Party under every provision of this license:
   1. Every entity operating the OpenAI business under the OpenAI name,
      including the operators of ChatGPT and the OpenAI API.
   2. Google LLC.
-  3. Their successors, assigns and Affiliates, applying the control test
-     in Section 2(a)(i) separately to each entity in A.1 and A.2.
-  4. The people and systems described in Sections 2(a)(ii) and (iii)
-     when acting or operating for the parties in A.1 through A.3 under
+  3. X Corp. and any entity operating the X social media platform
+     formerly known as Twitter.
+  4. Space Exploration Technologies Corp. (SpaceX) and any entity
+     operating the SpaceX business under the SpaceX name.
+  5. Their successors, assigns and Affiliates, applying the control test
+     in Section 2(a)(i) separately to each entity in A.1 through A.4.
+  6. The people and systems described in Sections 2(a)(ii) and (iii)
+     when acting or operating for the parties in A.1 through A.5 under
      the same conditions specified there for Anthropic and its Affiliates.
 
 B. Application and redistribution
